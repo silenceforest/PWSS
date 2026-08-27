@@ -1,0 +1,7 @@
+version: "3"
+
+tasks:
+  dev:
+    desc: Run the PWSS Streamlit app
+    cmds:
+      - streamlit run app.py
